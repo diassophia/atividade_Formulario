@@ -1,0 +1,21 @@
+.custom-button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #4d4d50, #2d2d2e);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.custom-button:hover {
+  opacity: 0.9;
+}
+
+.custom-button:disabled {
+  background: #fac6ffa6;
+  cursor: not-allowed;
+}
